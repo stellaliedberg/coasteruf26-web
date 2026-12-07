@@ -1,33 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- ===== SIDANS TITEL OCH BESKRIVNING (syns i Google och när länken delas) ===== -->
-  <title>Coaster UF – glasunderlägg och grytunderlägg i kork</title>
-  <meta name="description" content="Coaster UF är ett UF-företag från Lund som gör glasunderlägg och grytunderlägg i kork med motiv från Skåne.">
+  <title>Coaster UF – underlägg i kork med motiv från Skåne</title>
+  <meta name="description" content="Glasunderlägg och grytunderlägg i kork med motiv från Skåne. Ett UF-företag från Lund. Beställ via Instagram eller mejl.">
 
   <!-- Open Graph: hur sidan ser ut när länken delas på t.ex. Instagram eller i chattar -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Coaster UF – underlägg i kork">
   <meta property="og:description" content="Glasunderlägg och grytunderlägg i kork med motiv från Skåne. Ett UF-företag från Lund.">
-  <meta property="og:image" content="https://stellaliedberg.github.io/coasteruf26-web/bilder/glasunderlagg-motiv.jpg">
+  <meta property="og:image" content="https://stellaliedberg.github.io/coasteruf26-web/bilder/hero-grytunderlagg.jpg">
   <meta property="og:url" content="https://stellaliedberg.github.io/coasteruf26-web/">
 
   <link rel="icon" href="bilder/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="hoppa-lank" href="#innehall">Hoppa till innehållet</a>
 
-  <!-- ===== SIDHUVUD OCH MENY ===== -->
+  <!-- ===== SIDHUVUD ===== -->
   <header class="sidhuvud">
-    <div class="behallare sidhuvud-inre">
-      <a class="logga" href="#">Coaster UF</a>
-      <nav aria-label="Meny">
+    <div class="behallare sidhuvud-rad">
+      <a class="logga" href="#">
+        <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11.5" fill="#B5A48C" stroke="#7A5640" stroke-width="1.5"/><circle cx="13" cy="13" r="7" fill="none" stroke="#7A5640" stroke-width="1" stroke-dasharray="2 2.2"/></svg>
+        Coaster UF
+      </a>
+      <nav aria-label="Huvudmeny">
         <ul class="meny">
-          <li><a href="#om-oss">Om oss</a></li>
           <li><a href="#produkter">Produkter</a></li>
+          <li><a href="#om-oss">Om oss</a></li>
           <li><a href="#teamet">Teamet</a></li>
           <li><a href="#kontakt">Kontakt</a></li>
         </ul>
@@ -35,115 +39,154 @@
     </div>
   </header>
 
-  <main>
+  <main id="innehall">
 
-    <!-- ===== HERO (det första man ser) ===== -->
-    <section class="hero">
-      <div class="behallare hero-inre">
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-rubrik">
+      <div class="behallare hero-rad">
         <div class="hero-text">
-          <h1>Underlägg i kork med motiv från Skåne</h1>
-          <!-- Ändra meningen nedan om ni vill beskriva företaget på ett annat sätt -->
-          <p class="ingress">Vi är Coaster UF, ett UF-företag från Lund. Vi gör glasunderlägg och grytunderlägg i kork och trycker motiven själva.</p>
-          <div class="knappar">
-            <a class="knapp" href="#produkter">Se produkter och priser</a>
-            <a class="knapp knapp-ljus" href="#kontakt">Beställ</a>
+          <p class="overrubrik">UF-företag från Lund</p>
+          <h1 id="hero-rubrik">Underlägg i kork med motiv från Skåne</h1>
+          <!-- Ändra rubriken och meningen nedan. Uppdatera priserna här också om de ändras. -->
+          <p class="ingress">Glasunderlägg och grytunderlägg som vi trycker själva. Glasunderlägg från 39&nbsp;kr, grytunderlägg 55&nbsp;kr.</p>
+          <div class="knapprad">
+            <a class="knapp" href="https://www.instagram.com/uf_coaster26/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+              Beställ via Instagram
+            </a>
+            <a class="knapp knapp--sekundar" href="#produkter">Se produkter och priser</a>
           </div>
         </div>
-        <img class="hero-bild" src="bilder/glasunderlagg-motiv.jpg" width="600" height="450"
-             alt="Runda glasunderlägg i kork med motiven Skanör, God Jul, slott, tomte, snöflinga och julgran.">
-      </div>
-    </section>
-
-    <!-- ===== OM OSS ===== -->
-    <section id="om-oss" class="sektion">
-      <div class="behallare smal">
-        <h2>Om oss</h2>
-        <!-- Ändra texten i styckena nedan -->
-        <p>Coaster UF är ett svenskt UF-företag som skapar stilrena och minimalistiska underlägg i kork. Vårt mål är att erbjuda praktiska och vackra produkter som passar in i alla hem. Vi fokuserar på skandinavisk design, enkelhet och hållbarhet.</p>
-        <p>Motiven är inspirerade av skånska platser, till exempel Lund, Malmö och Lomma. Ett underlägg skyddar bordet, men det kan också vara en present eller ett minne från en plats man tycker om.</p>
-        <p>För att inte göra fler underlägg än vi behöver köper vi in material efter hur mycket som efterfrågas. Vi väljer hellre tidlösa motiv än sådant som bara är trendigt just nu.</p>
+        <figure class="bildram hero-bild">
+          <img src="bilder/hero-grytunderlagg.jpg" width="360" height="450" alt="Tre runda grytunderlägg i kork med Malmös silhuett och texten MALMÖ.">
+        </figure>
       </div>
     </section>
 
     <!-- ===== PRODUKTER ===== -->
-    <section id="produkter" class="sektion sektion-vit">
+    <section id="produkter" class="sektion sektion--ljus" aria-labelledby="produkter-rubrik">
       <div class="behallare">
-        <h2>Produkter</h2>
-        <p class="sektion-ingress">Alla underlägg är gjorda i kork, och motiven trycker vi själva.</p>
+        <h2 id="produkter-rubrik" class="sektion-rubrik">Produkter</h2>
+        <p class="sektion-intro">Alla underlägg är i kork och har motiv som vi trycker själva.</p>
 
         <div class="produkter">
 
-          <!-- PRODUKTKORT: kopiera från <article> till </article> för att lägga till en ny produkt -->
+          <!-- PRODUKTKORT: kopiera från <article> till </article> för en ny produkt -->
           <article class="produkt">
-            <img src="bilder/glasunderlagg-motiv.jpg" width="600" height="450"
-                 alt="Glasunderlägg i kork med olika motiv, bland annat Skanör, God Jul och en julgran.">
+            <img class="produkt-bild" src="bilder/glasunderlagg-motiv.jpg" width="270" height="270" alt="Sex runda glasunderlägg i kork med motiven Skanör, God Jul, ett slott, en tomte, en snöflinga och en julgran.">
             <div class="produkt-text">
               <h3>Glasunderlägg</h3>
-              <p>Runda underlägg i kork med olika motiv. Just nu finns bland annat Skanör, God Jul, slott, tomte, snöflinga och julgran.</p>
-              <!-- Priser: ändra siffrorna här -->
+              <p class="produkt-motiv"><strong>Motiv:</strong> Skanör, God Jul, slott, tomte, snöflinga, julgran</p>
+              <!-- Priser: ändra siffrorna här. Styckpriset (kr/st) räknas inte ut automatiskt. -->
               <table class="pristabell">
-                <caption>Pris</caption>
+                <caption class="visuellt-dold">Priser för glasunderlägg</caption>
+                <thead><tr><th scope="col">Antal</th><th scope="col">Pris</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">1 st</th><td>39 kr</td></tr>
-                  <tr><th scope="row">2 st</th><td>69 kr</td></tr>
-                  <tr><th scope="row">3 st</th><td>100 kr</td></tr>
-                  <tr><th scope="row">4 st</th><td>120 kr</td></tr>
+                  <tr><td>1 st</td><td class="pris">39 kr</td></tr>
+                  <tr><td>2 st</td><td class="pris">69 kr <span class="styckpris">34,50 kr/st</span></td></tr>
+                  <tr><td>3 st</td><td class="pris">100 kr <span class="styckpris">33,33 kr/st</span></td></tr>
+                  <tr class="basta"><td>4 st</td><td class="pris">120 kr <span class="styckpris">30 kr/st</span></td></tr>
                 </tbody>
               </table>
+              <p class="prisnot">Ju fler du köper, desto billigare per styck.</p>
             </div>
           </article>
 
           <!-- PRODUKTKORT -->
           <article class="produkt">
-            <img src="bilder/grytunderlagg-malmo.jpg" width="450" height="600"
-                 alt="Runda grytunderlägg i kork med Malmös silhuett och texten MALMÖ.">
+            <img class="produkt-bild" src="bilder/grytunderlagg-malmo.jpg" width="340" height="340" alt="Runda grytunderlägg i kork med Malmös silhuett och texten MALMÖ.">
             <div class="produkt-text">
               <h3>Grytunderlägg</h3>
-              <p>Runda grytunderlägg i kork med Malmös silhuett och texten "MALMÖ".</p>
-              <p class="pris">55 kr</p>
+              <p class="produkt-motiv"><strong>Motiv:</strong> Malmö-silhuett med texten ”MALMÖ”</p>
+              <table class="pristabell">
+                <caption class="visuellt-dold">Pris för grytunderlägg</caption>
+                <thead><tr><th scope="col">Antal</th><th scope="col">Pris</th></tr></thead>
+                <tbody>
+                  <tr><td>1 st</td><td class="pris">55 kr</td></tr>
+                </tbody>
+              </table>
             </div>
           </article>
 
         </div>
 
-        <!-- Så beställer man -->
-        <div class="bestall">
+        <div class="bestall-ruta">
           <h3>Så beställer du</h3>
-          <p>Skicka ett meddelande till oss på Instagram eller mejla oss. Skriv vilka motiv du vill ha och hur många.</p>
+          <p>Skicka ett DM på Instagram eller mejla oss. Skriv vilka motiv du vill ha och hur många.</p>
           <p>[Skriv hur kunden får sin beställning, till exempel hämtning i Lund, och hur man betalar]</p>
-          <a class="knapp" href="#kontakt">Till kontaktuppgifterna</a>
+          <div class="knapprad">
+            <a class="knapp" href="https://www.instagram.com/uf_coaster26/">Beställ via Instagram</a>
+            <a class="knapp knapp--sekundar" href="mailto:coasteruf55@gmail.com?subject=Best%C3%A4llning">Mejla oss</a>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ===== OM OSS ===== -->
+    <section id="om-oss" class="sektion" aria-labelledby="om-rubrik">
+      <div class="behallare om-rad">
+        <div class="brodtext">
+          <h2 id="om-rubrik" class="sektion-rubrik">Om oss</h2>
+          <!-- Ändra texten om företaget här -->
+          <p class="ingress">Coaster UF är ett svenskt UF-företag som skapar stilrena och minimalistiska underlägg i kork. Vårt mål är att erbjuda praktiska och vackra produkter som passar in i alla hem. Vi fokuserar på skandinavisk design, enkelhet och hållbarhet.</p>
+        </div>
+        <ul class="fakta">
+          <li>
+            <h3>Motiv från Skåne</h3>
+            <p>Motiven är inspirerade av skånska platser som Lund, Malmö och Lomma. Underläggen fungerar i vardagen, som present eller som ett minne från en plats.</p>
+          </li>
+          <li>
+            <h3>Hållbart</h3>
+            <p>Vi köper in efter efterfrågan för att slippa överproduktion, och vi väljer tidlösa motiv i stället för motiv som följer trender.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- ===== TEAMET ===== -->
-    <section id="teamet" class="sektion">
-      <div class="behallare teamet-inre">
+    <section id="teamet" class="sektion sektion--ljus" aria-labelledby="team-rubrik">
+      <div class="behallare team-rad">
+        <figure class="bildram team-bild">
+          <img src="bilder/teamet-vid-bordet.jpg" width="338" height="422" alt="Teamet bakom Coaster UF vid sitt säljbord med underlägg i kork.">
+        </figure>
         <div>
-          <h2>Teamet</h2>
-          <p>Coaster UF drivs av tre elever på Hedda Anderssongymnasiet i Lund.</p>
+          <h2 id="team-rubrik" class="sektion-rubrik">Teamet</h2>
+          <p class="brodtext team-intro">Vi är tre elever på Hedda Anderssongymnasiet i Lund som driver Coaster UF.</p>
           <!-- Ändra namn och roller här -->
           <ul class="team-lista">
-            <li><strong>Stella Liedberg</strong> <span>VD</span></li>
-            <li><strong>Theo Strandberg</strong> <span>Ekonomiansvarig</span></li>
-            <li><strong>Alexander Nilsson</strong> <span>Produktansvarig</span></li>
+            <li><span class="team-namn">Stella Liedberg</span> <span class="team-roll">VD</span></li>
+            <li><span class="team-namn">Theo Strandberg</span> <span class="team-roll">Ekonomiansvarig</span></li>
+            <li><span class="team-namn">Alexander Nilsson</span> <span class="team-roll">Produktansvarig</span></li>
           </ul>
         </div>
-        <img class="team-bild" src="bilder/teamet-vid-bordet.jpg" width="338" height="600"
-             alt="Teamet bakom Coaster UF vid sitt säljbord med underlägg och prislista.">
       </div>
     </section>
 
     <!-- ===== KONTAKT ===== -->
-    <section id="kontakt" class="sektion sektion-mork">
-      <div class="behallare smal">
-        <h2>Kontakt</h2>
-        <p>Vill du beställa eller har du en fråga? Hör av dig!</p>
+    <section id="kontakt" class="sektion sektion--mork" aria-labelledby="kontakt-rubrik">
+      <div class="behallare">
+        <h2 id="kontakt-rubrik" class="sektion-rubrik">Kontakt</h2>
+        <p class="brodtext">Vill du beställa eller fråga något? Skicka ett DM på Instagram eller mejla oss.</p>
         <!-- Ändra e-post och användarnamn här. Ändra både länken (href) och texten. -->
-        <ul class="kontakt-lista">
-          <li><span>E-post</span> <a href="mailto:coasteruf55@gmail.com">coasteruf55@gmail.com</a></li>
-          <li><span>Instagram</span> <a href="https://www.instagram.com/uf_coaster26/">@uf_coaster26</a></li>
-          <li><span>TikTok</span> <a href="https://www.tiktok.com/@coaster_uf">@coaster_uf</a></li>
+        <ul class="kontaktlista">
+          <li>
+            <a class="kontaktlank kontaktlank--forsta" href="https://www.instagram.com/uf_coaster26/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+              <span class="kontaktlank-text"><span class="kontaktlank-namn">Instagram</span><span class="kontaktlank-varde">@uf_coaster26</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="kontaktlank" href="mailto:coasteruf55@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span class="kontaktlank-text"><span class="kontaktlank-namn">Mejl</span><span class="kontaktlank-varde">coasteruf55@gmail.com</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="kontaktlank" href="https://www.tiktok.com/@coaster_uf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.4 4.6 5 5"/></svg>
+              <span class="kontaktlank-text"><span class="kontaktlank-namn">TikTok</span><span class="kontaktlank-varde">@coaster_uf</span></span>
+            </a>
+          </li>
         </ul>
       </div>
     </section>
@@ -153,10 +196,9 @@
   <!-- ===== SIDFOT ===== -->
   <footer class="sidfot">
     <div class="behallare">
-      <p>Coaster UF – ett UF-företag inom Ung Företagsamhet</p>
-      <p>Hedda Anderssongymnasiet, Lund · 2026</p>
+      <p>Coaster UF – ett UF-företag inom <a href="https://ungforetagsamhet.se/">Ung Företagsamhet</a></p>
+      <p>Hedda Anderssongymnasiet, Lund, 2026</p>
     </div>
   </footer>
-
 </body>
 </html>

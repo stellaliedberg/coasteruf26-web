@@ -1,409 +1,403 @@
-/* ==========================================================
-   FÄRGER OCH TYPSNITT
-   Ändra här för att byta färg eller typsnitt på hela sidan.
-   ========================================================== */
+/* =========================================================
+   Coaster UF – stilmall
+   Allt som styr utseendet finns i variablerna här nedanför.
+   Ändra en färg eller ett typsnitt på ett ställe, så ändras det överallt.
+   ========================================================= */
+
 :root {
   /* Färger (från affärsplanen) */
-  --beige: #B5A48C;        /* bara till ytor och dekor, inte bakom text */
-  --kram: #EDE5D8;         /* bakgrund */
-  --vit: #FBF8F3;          /* ljus bakgrund i produktsektionen */
-  --brun: #7A5640;         /* rubriker, länkar och knappar */
-  --oliv: #6B703F;         /* accent */
-  --gragron: #4B5347;      /* mörk sektion (kontakt) och sidfot */
-  --text: #2E2A26;         /* vanlig text */
+  --kram: #EDE5D8;          /* bakgrund */
+  --kram-ljus: #F7F2EA;     /* kort och ljusa ytor */
+  --beige: #B5A48C;         /* BARA ytor, linjer och dekor – aldrig bakom text */
+  --brun: #7A5640;          /* rubriker, knappar, länkar */
+  --brun-mork: #5E4231;     /* brödtext och hover på knappar */
+  --oliv: #62673A;          /* accent (lite mörkare än #6B703F så att små texter klarar AA) */
+  --gragron: #4B5347;       /* mörka sektioner */
+  --vit: #FFFFFF;
 
-  /* Typsnitt (systemtypsnitt, inget laddas ner) */
-  --rubrik-typsnitt: Georgia, "Times New Roman", serif;
-  --text-typsnitt: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  /* Typsnitt – bara systemtypsnitt */
+  --font-rubrik: Georgia, "Times New Roman", serif;
+  --font-text: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
-  /* Mått */
-  --max-bredd: 1100px;
-  --rundning: 12px;
+  /* Textstorlekar (mobil). Större skärmar: se längst ner. */
+  --text-liten: 0.875rem;   /* 14 px */
+  --text-bas: 1.0625rem;    /* 17 px */
+  --text-ingress: 1.1875rem;/* 19 px */
+  --rubrik-3: 1.375rem;     /* 22 px */
+  --rubrik-2: 1.875rem;     /* 30 px */
+  --rubrik-1: 2.375rem;     /* 38 px */
+
+  /* Avstånd – använd bara de här stegen */
+  --s1: 0.5rem;   /*  8 px */
+  --s2: 1rem;     /* 16 px */
+  --s3: 1.5rem;   /* 24 px */
+  --s4: 2rem;     /* 32 px */
+  --s5: 3rem;     /* 48 px */
+  --s6: 4.5rem;   /* 72 px */
+
+  --sektion-luft: var(--s6);
+  --sidbredd: 70rem;        /* 1120 px */
+  --radie: 12px;
+  --fokus: var(--brun);     /* färgen på fokusramen */
 }
 
-/* ==========================================================
-   GRUNDINSTÄLLNINGAR
-   ========================================================== */
+/* ---------- Grund ---------- */
 *,
 *::before,
-*::after {
-  box-sizing: border-box;
-}
+*::after { box-sizing: border-box; }
 
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 5rem; /* så att rubriker inte hamnar under menyn */
-}
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
   background: var(--kram);
-  color: var(--text);
-  font-family: var(--text-typsnitt);
-  font-size: 1.0625rem;
+  color: var(--brun-mork);
+  font-family: var(--font-text);
+  font-size: var(--text-bas);
   line-height: 1.6;
 }
 
-img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-}
+img { display: block; max-width: 100%; height: auto; }
 
-h1,
-h2,
-h3 {
-  font-family: var(--rubrik-typsnitt);
-  font-weight: normal;
-  color: var(--brun);
-  line-height: 1.2;
-  margin: 0 0 0.75rem;
-}
-
-h1 { font-size: clamp(2rem, 6vw, 3.25rem); }
-h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
-h3 { font-size: 1.5rem; }
-
-p {
-  margin: 0 0 1rem;
-}
-
-a {
+h1, h2, h3 {
+  margin: 0;
+  font-family: var(--font-rubrik);
+  font-weight: 400;
+  line-height: 1.15;
   color: var(--brun);
 }
+h1 { font-size: var(--rubrik-1); }
+h2 { font-size: var(--rubrik-2); }
+h3 { font-size: var(--rubrik-3); }
 
-/* Tydlig markering när man navigerar med tangentbordet */
-a:focus-visible {
-  outline: 3px solid var(--oliv);
+p { margin: 0; }
+
+a { color: var(--brun); text-underline-offset: 0.2em; }
+a:hover { color: var(--brun-mork); text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 3px solid var(--fokus);
   outline-offset: 3px;
   border-radius: 4px;
 }
 
-/* Centrerar innehållet och ger luft på sidorna */
+.visuellt-dold {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.hoppa-lank {
+  position: absolute;
+  left: var(--s2);
+  top: -4rem;
+  padding: var(--s1) var(--s2);
+  background: var(--brun);
+  color: var(--vit);
+  border-radius: var(--radie);
+}
+.hoppa-lank:focus { top: var(--s2); }
+
+/* Innehållet blir aldrig bredare än --sidbredd */
 .behallare {
-  max-width: var(--max-bredd);
+  width: 100%;
+  max-width: var(--sidbredd);
   margin: 0 auto;
-  padding: 0 1.25rem;
+  padding: 0 var(--s3);
 }
 
-/* Smalare spalt för textsektioner */
-.smal {
-  max-width: 720px;
-}
+.sektion { padding: var(--sektion-luft) 0; }
+.sektion--ljus { background: var(--kram-ljus); }
+.sektion--mork { background: var(--gragron); color: var(--kram); --fokus: var(--kram); }
+.sektion--mork h2,
+.sektion--mork h3,
+.sektion--mork a { color: var(--kram); }
 
-/* ==========================================================
-   KNAPPAR
-   ========================================================== */
-.knappar {
+.sektion-rubrik {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   gap: 0.75rem;
-  margin-top: 1.5rem;
+  margin-bottom: var(--s3);
 }
+/* Liten korkcirkel före varje sektionsrubrik */
+.sektion-rubrik::before {
+  content: "";
+  flex: none;
+  width: 0.875rem;
+  height: 0.875rem;
+  border-radius: 50%;
+  background: var(--beige);
+  box-shadow: 0 0 0 3px var(--kram), 0 0 0 4px var(--beige);
+}
+.sektion--ljus .sektion-rubrik::before { box-shadow: 0 0 0 3px var(--kram-ljus), 0 0 0 4px var(--beige); }
+.sektion--mork .sektion-rubrik::before { box-shadow: 0 0 0 3px var(--gragron), 0 0 0 4px var(--beige); }
 
-.knapp {
-  display: inline-block;
-  min-height: 44px;
-  padding: 0.7rem 1.4rem;
-  background: var(--brun);
-  color: var(--kram);
-  border: 2px solid var(--brun);
-  border-radius: 999px;
+.overrubrik {
+  font-size: var(--text-liten);
   font-weight: 600;
-  text-decoration: none;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--oliv);
 }
+.ingress { font-size: var(--text-ingress); max-width: 34rem; }
+.brodtext { max-width: 38rem; }
+.brodtext p + p { margin-top: var(--s2); }
 
-.knapp:hover {
-  background: var(--text);
-  border-color: var(--text);
-}
-
-/* Ljus variant: kantlinje i stället för fylld */
-.knapp-ljus {
-  background: transparent;
-  color: var(--brun);
-}
-
-.knapp-ljus:hover {
-  background: var(--brun);
-  border-color: var(--brun);
-  color: var(--kram);
-}
-
-/* ==========================================================
-   SIDHUVUD OCH MENY
-   ========================================================== */
-.sidhuvud {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: var(--kram);
-  border-bottom: 1px solid var(--beige);
-}
-
-.sidhuvud-inre {
+/* ---------- Sidhuvud och meny ---------- */
+.sidhuvud { border-bottom: 1px solid var(--beige); }
+.sidhuvud-rad {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.25rem 1.5rem;
-  padding-top: 0.6rem;
-  padding-bottom: 0.6rem;
+  gap: 0 var(--s3);
+  padding-top: var(--s1);
+  padding-bottom: var(--s1);
 }
-
 .logga {
-  font-family: var(--rubrik-typsnitt);
-  font-size: 1.6rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 44px;
+  font-family: var(--font-rubrik);
+  font-size: 1.5rem;
   color: var(--brun);
   text-decoration: none;
 }
+.logga:hover { color: var(--brun); text-decoration: none; }
+.logga svg { flex: none; }
 
 .meny {
   display: flex;
   flex-wrap: wrap;
-  gap: 0 1.25rem;
-  margin: 0;
+  gap: 0 var(--s1);
+  margin: 0 0 0 calc(var(--s1) * -1);
   padding: 0;
   list-style: none;
 }
-
 .meny a {
-  display: inline-block;
-  padding: 0.6rem 0;
-  color: var(--text);
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--s1);
+  font-size: 1rem;
   text-decoration: none;
 }
+.meny a:hover { text-decoration: underline; }
 
-.meny a:hover {
-  color: var(--brun);
-  text-decoration: underline;
-}
+/* ---------- Knappar ---------- */
+.knapprad { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 
-/* ==========================================================
-   HERO
-   ========================================================== */
-.hero {
-  padding: 2.5rem 0 1rem;
-}
-
-.hero-inre {
-  display: grid;
-  gap: 2rem;
+.knapp {
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--brun);
+  border-radius: 999px;
+  background: var(--brun);
+  color: var(--vit);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
 }
+.knapp:hover { background: var(--brun-mork); border-color: var(--brun-mork); color: var(--vit); text-decoration: none; }
 
-.ingress {
-  font-size: 1.2rem;
-  max-width: 34rem;
+.knapp--sekundar { background: transparent; color: var(--brun); }
+.knapp--sekundar:hover { background: var(--brun); color: var(--vit); }
+
+.knapp svg { width: 20px; height: 20px; flex: none; }
+
+/* ---------- Hero ---------- */
+.hero { padding: var(--s5) 0 var(--sektion-luft); }
+.hero-rad { display: grid; gap: var(--s4); }
+.hero-text { display: grid; gap: var(--s3); align-content: center; }
+.hero-text .overrubrik { margin-bottom: calc(var(--s2) * -1); }
+
+/* Bildram: ljus kant runt fotot gör att korken hamnar i fokus */
+.bildram {
+  margin: 0;
+  padding: 0.625rem;
+  background: var(--kram-ljus);
+  border: 1px solid var(--beige);
+  border-radius: calc(var(--radie) + 6px);
 }
-
-.hero-bild {
+.bildram img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: var(--rundning);
-  border: 6px solid var(--beige);
+  border-radius: var(--radie);
 }
+.hero-bild img { object-position: 50% 45%; }
 
-/* ==========================================================
-   SEKTIONER
-   ========================================================== */
-.sektion {
-  padding: 3.5rem 0;
-}
+/* ---------- Produkter ---------- */
+.sektion-intro { margin-bottom: var(--s4); max-width: 38rem; }
 
-.sektion-vit {
-  background: var(--vit);
-}
+.produkter { display: grid; gap: var(--s3); }
 
-.sektion-ingress {
-  font-size: 1.15rem;
-  margin-bottom: 2rem;
-}
-
-/* Mörk sektion (kontakt) */
-.sektion-mork {
-  background: var(--gragron);
-  color: var(--kram);
-}
-
-.sektion-mork h2 {
-  color: var(--kram);
-}
-
-.sektion-mork a {
-  color: #FFFFFF;
-}
-
-.sektion-mork a:focus-visible {
-  outline-color: var(--kram);
-}
-
-/* ==========================================================
-   PRODUKTER
-   ========================================================== */
-.produkter {
-  display: grid;
-  gap: 1.5rem;
-}
-
+/* PRODUKTKORT – kopiera hela <article class="produkt"> för en ny produkt */
 .produkt {
-  display: flex;
-  flex-direction: column;
-  background: var(--kram);
-  border-radius: var(--rundning);
+  display: grid;
+  background: var(--kram-ljus);
+  border: 1px solid var(--beige);
+  border-radius: calc(var(--radie) + 6px);
   overflow: hidden;
 }
-
-/* Alla produktbilder beskärs till samma format (4:3), så att korten blir lika höga.
-   Motivet ska ligga i mitten av bilden. */
-.produkt img {
+.produkt-bild {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4 / 3;     /* mobil: lägre bild, mindre bakgrund */
   object-fit: cover;
 }
-
 .produkt-text {
-  padding: 1.25rem 1.25rem 1.5rem;
+  display: grid;
+  gap: var(--s2);
+  align-content: start;
+  padding: var(--s3);
 }
-
-.pris {
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: var(--brun);
-}
+.produkt-motiv { font-size: var(--text-liten); }
+.produkt-motiv strong { color: var(--brun); }
 
 .pristabell {
+  width: 100%;
   border-collapse: collapse;
-  min-width: 12rem;
+  font-variant-numeric: tabular-nums;
 }
-
-.pristabell caption {
-  text-align: left;
-  font-weight: 700;
-  margin-bottom: 0.25rem;
-}
-
-.pristabell th,
-.pristabell td {
-  padding: 0.35rem 0;
-  border-bottom: 1px solid var(--beige);
-  text-align: left;
-}
-
 .pristabell th {
-  font-weight: normal;
-  padding-right: 2rem;
-}
-
-.pristabell td {
-  font-weight: 700;
+  padding: 0 0 var(--s1);
+  font-size: var(--text-liten);
+  font-weight: 600;
+  text-align: left;
   color: var(--brun);
-  text-align: right;
 }
-
-.bestall {
-  margin-top: 2.5rem;
-  padding: 1.5rem;
-  border: 2px solid var(--beige);
-  border-radius: var(--rundning);
-  max-width: 720px;
+.pristabell th:last-child,
+.pristabell td:last-child { text-align: right; }
+.pristabell td {
+  padding: 0.625rem 0;
+  border-top: 1px solid var(--beige);
 }
+.pristabell .pris { font-weight: 700; color: var(--brun); }
+.pristabell .styckpris {
+  display: block;
+  font-size: var(--text-liten);
+  font-weight: 400;
+  color: var(--brun-mork);
+}
+.pristabell .basta .styckpris { color: var(--oliv); font-weight: 700; }
 
-/* ==========================================================
-   TEAMET
-   ========================================================== */
-.teamet-inre {
+.prisnot { font-size: var(--text-liten); color: var(--oliv); font-weight: 600; }
+
+/* Ruta: Så beställer du */
+.bestall-ruta {
   display: grid;
-  gap: 2rem;
-  align-items: center;
+  gap: var(--s2);
+  margin-top: var(--s4);
+  padding: var(--s3);
+  border: 2px dashed var(--beige);
+  border-radius: calc(var(--radie) + 6px);
 }
 
-.team-lista {
-  margin: 1.5rem 0 0;
-  padding: 0;
-  list-style: none;
+/* ---------- Om oss ---------- */
+.om-rad { display: grid; gap: var(--s4); }
+.fakta { display: grid; gap: var(--s2); margin: 0; padding: 0; list-style: none; }
+.fakta li {
+  display: grid;
+  gap: var(--s1);
+  padding: var(--s3);
+  background: var(--kram-ljus);
+  border-top: 4px solid var(--beige);
+  border-radius: var(--radie);
 }
 
+/* ---------- Teamet ---------- */
+.team-rad { display: grid; gap: var(--s4); }
+.team-bild img { aspect-ratio: 4 / 5; object-position: 50% 30%; }
+.team-lista { display: grid; gap: 0; margin: 0 0 var(--s3); padding: 0; list-style: none; }
 .team-lista li {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 0 1rem;
-  padding: 0.75rem 0;
+  gap: 0 var(--s2);
+  padding: var(--s2) 0;
   border-bottom: 1px solid var(--beige);
 }
+.team-namn { font-family: var(--font-rubrik); font-size: 1.25rem; color: var(--brun); }
+.team-roll { color: var(--brun-mork); }
 
-.team-lista span {
-  color: var(--brun);
-}
-
-.team-bild {
-  width: 100%;
-  max-width: 340px;
-  border-radius: var(--rundning);
-}
-
-/* ==========================================================
-   KONTAKT
-   ========================================================== */
-.kontakt-lista {
-  margin: 1.5rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.kontakt-lista li {
+/* ---------- Kontakt ---------- */
+.kontaktlista { display: grid; gap: 0.75rem; margin: var(--s4) 0 0; padding: 0; list-style: none; }
+.kontaktlank {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0 1rem;
-  padding: 0.75rem 0;
-  border-bottom: 1px solid rgba(237, 229, 216, 0.3);
+  align-items: center;
+  gap: var(--s2);
+  min-height: 64px;
+  padding: 0.75rem var(--s3);
+  border: 1px solid rgba(237, 229, 216, 0.4);
+  border-radius: var(--radie);
+  text-decoration: none;
 }
+.kontaktlank:hover { background: rgba(237, 229, 216, 0.12); text-decoration: none; }
+.kontaktlank svg { width: 24px; height: 24px; flex: none; }
+.kontaktlank-text { display: grid; line-height: 1.3; }
+.kontaktlank-namn { font-size: var(--text-liten); opacity: 0.9; }
+.kontaktlank-varde { font-weight: 600; word-break: break-word; }
+.kontaktlank--forsta { background: var(--kram); }
+.sektion--mork .kontaktlank--forsta,
+.sektion--mork .kontaktlank--forsta:hover { color: var(--gragron); }
+.kontaktlank--forsta:hover { background: var(--kram-ljus); }
 
-.kontakt-lista span {
-  min-width: 6rem;
-}
-
-.kontakt-lista a {
-  font-weight: 600;
-}
-
-/* ==========================================================
-   SIDFOT
-   ========================================================== */
+/* ---------- Sidfot ---------- */
 .sidfot {
-  background: var(--text);
+  padding: var(--s4) 0;
+  background: var(--brun);
   color: var(--kram);
-  padding: 1.5rem 0;
-  font-size: 0.95rem;
+  font-size: var(--text-liten);
+  --fokus: var(--kram);
+}
+.sidfot a { color: var(--kram); }
+.sidfot .behallare { display: grid; gap: 0.25rem; }
+
+/* =========================================================
+   Surfplatta och uppåt (från 600 px)
+   ========================================================= */
+@media (min-width: 37.5rem) {
+  .produkt { grid-template-columns: 224px 1fr; align-items: start; }
+  .produkt-bild {
+    width: calc(100% - var(--s3));
+    aspect-ratio: 1 / 1;
+    margin: var(--s3) 0 var(--s3) var(--s3);
+    border-radius: var(--radie);
+  }
+  .kontaktlista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-.sidfot p {
-  margin: 0.25rem 0;
+/* =========================================================
+   Dator (från 992 px)
+   ========================================================= */
+@media (min-width: 62rem) {
+  :root {
+    --text-bas: 1.125rem;    /* 18 px */
+    --text-ingress: 1.3125rem;
+    --rubrik-3: 1.5rem;
+    --rubrik-2: 2.5rem;
+    --rubrik-1: 3.5rem;
+    --sektion-luft: 6rem;
+  }
+  .behallare { padding: 0 var(--s5); }
+  .hero { padding-top: var(--s6); }
+  .hero-rad { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s6); }
+  .hero-bild { max-width: 420px; justify-self: end; }
+  .hero-bild img { aspect-ratio: 4 / 5; }
+  .produkter { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bestall-ruta { grid-template-columns: 1fr auto; align-items: center; column-gap: var(--s4); }
+  .bestall-ruta .knapprad { grid-row: 1 / span 3; grid-column: 2; }
+  .om-rad { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s6); }
+  .team-rad { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s6); align-items: center; }
+  .team-bild { max-width: 360px; }
 }
-
-/* ==========================================================
-   STÖRRE SKÄRMAR (surfplatta och dator)
-   ========================================================== */
-@media (min-width: 700px) {
-  .produkter {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .teamet-inre {
-    grid-template-columns: 1fr auto;
-    gap: 3rem;
-  }
-}
-
-@media (min-width: 900px) {
-  .hero {
-    padding: 4rem 0 2rem;
-  }
-
-  .hero-inre {
-    grid-template-columns: 1.1fr 1fr;
-    gap: 3rem;
-  }
-}
+.team-intro { margin-bottom: var(--s3); }

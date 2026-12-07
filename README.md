@@ -37,13 +37,14 @@ Efter några minuter syns ändringen på sidan. Ladda om sidan om den inte har u
 
 Bilderna som används just nu:
 
-| Fil | Var på sidan |
-|---|---|
-| `glasunderlagg-motiv.jpg` | Överst på sidan och på kortet för glasunderlägg |
-| `grytunderlagg-malmo.jpg` | Kortet för grytunderlägg |
-| `teamet-vid-bordet.jpg` | Teamet |
+| Fil | Var på sidan | Bästa format | Minsta storlek |
+|---|---|---|---|
+| `hero-grytunderlagg.jpg` | Överst på sidan | Stående 4:5 | 1000 × 1250 px |
+| `glasunderlagg-motiv.jpg` | Kortet för glasunderlägg | Kvadrat 1:1 | 1200 × 1200 px |
+| `grytunderlagg-malmo.jpg` | Kortet för grytunderlägg | Kvadrat 1:1 | 1200 × 1200 px |
+| `teamet-vid-bordet.jpg` | Teamet | Stående 4:5 | 900 × 1125 px |
 
-Produktbilderna visas som kvadrater, så motivet ska vara i mitten av bilden. Ta gärna bilderna rakt uppifrån i dagsljus, mot en ljus och lugn bakgrund.
+Sidan beskär bilderna själv, så andra mått fungerar också. Motivet ska då ligga i mitten av bilden. Ta gärna bilderna rakt uppifrån i dagsljus, mot en ljus och lugn bakgrund som linne, ljust trä eller en krämfärgad duk. Spara som JPG under 300 kB.
 
 ## Lägga till en ny bild
 
