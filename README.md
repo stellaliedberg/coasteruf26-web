@@ -59,6 +59,16 @@ Sidan beskär bilderna själv, så andra mått fungerar också. Motivet ska då 
 
 I `index.html` finns en kommentar `PRODUKTKORT` vid varje produkt. Kopiera allt från `<article class="produkt">` till `</article>`, klistra in det efter den sista produkten och ändra bild, namn, text och pris.
 
+## Motivsidan (motiv.html)
+
+Sidan `motiv.html` visar alla motiv, en kort berättelse och hur man beställer ett eget motiv.
+
+**Lägga till ett motiv:** kopiera ett helt `<li class="motiv"> … </li>` i `motiv.html` och ändra namn, pris och alt-text. Lägg en kvadratisk bild av motivet i mappen `bilder/motiv/`.
+
+**Ändra priser:** priserna står både på startsidan (`index.html`) och på motivsidan (`motiv.html`). Ändra på båda ställena.
+
+**Eget motiv:** byt platshållarna `[ANTAL]`, `[PRIS]` och `[TID]` i `motiv.html`. Ta sedan bort `class="platshallare"` runt dem, så försvinner den streckade ramen.
+
 ## Be Copilot göra en ändring
 
 Om ni inte vill ändra själva kan GitHub Copilot göra det åt er.
