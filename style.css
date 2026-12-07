@@ -1,0 +1,409 @@
+/* ==========================================================
+   FÄRGER OCH TYPSNITT
+   Ändra här för att byta färg eller typsnitt på hela sidan.
+   ========================================================== */
+:root {
+  /* Färger (från affärsplanen) */
+  --beige: #B5A48C;        /* bara till ytor och dekor, inte bakom text */
+  --kram: #EDE5D8;         /* bakgrund */
+  --vit: #FBF8F3;          /* ljus bakgrund i produktsektionen */
+  --brun: #7A5640;         /* rubriker, länkar och knappar */
+  --oliv: #6B703F;         /* accent */
+  --gragron: #4B5347;      /* mörk sektion (kontakt) och sidfot */
+  --text: #2E2A26;         /* vanlig text */
+
+  /* Typsnitt (systemtypsnitt, inget laddas ner) */
+  --rubrik-typsnitt: Georgia, "Times New Roman", serif;
+  --text-typsnitt: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* Mått */
+  --max-bredd: 1100px;
+  --rundning: 12px;
+}
+
+/* ==========================================================
+   GRUNDINSTÄLLNINGAR
+   ========================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* så att rubriker inte hamnar under menyn */
+}
+
+body {
+  margin: 0;
+  background: var(--kram);
+  color: var(--text);
+  font-family: var(--text-typsnitt);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--rubrik-typsnitt);
+  font-weight: normal;
+  color: var(--brun);
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); }
+h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
+h3 { font-size: 1.5rem; }
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--brun);
+}
+
+/* Tydlig markering när man navigerar med tangentbordet */
+a:focus-visible {
+  outline: 3px solid var(--oliv);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Centrerar innehållet och ger luft på sidorna */
+.behallare {
+  max-width: var(--max-bredd);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Smalare spalt för textsektioner */
+.smal {
+  max-width: 720px;
+}
+
+/* ==========================================================
+   KNAPPAR
+   ========================================================== */
+.knappar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.knapp {
+  display: inline-block;
+  min-height: 44px;
+  padding: 0.7rem 1.4rem;
+  background: var(--brun);
+  color: var(--kram);
+  border: 2px solid var(--brun);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.knapp:hover {
+  background: var(--text);
+  border-color: var(--text);
+}
+
+/* Ljus variant: kantlinje i stället för fylld */
+.knapp-ljus {
+  background: transparent;
+  color: var(--brun);
+}
+
+.knapp-ljus:hover {
+  background: var(--brun);
+  border-color: var(--brun);
+  color: var(--kram);
+}
+
+/* ==========================================================
+   SIDHUVUD OCH MENY
+   ========================================================== */
+.sidhuvud {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--kram);
+  border-bottom: 1px solid var(--beige);
+}
+
+.sidhuvud-inre {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.logga {
+  font-family: var(--rubrik-typsnitt);
+  font-size: 1.6rem;
+  color: var(--brun);
+  text-decoration: none;
+}
+
+.meny {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.meny a {
+  display: inline-block;
+  padding: 0.6rem 0;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.meny a:hover {
+  color: var(--brun);
+  text-decoration: underline;
+}
+
+/* ==========================================================
+   HERO
+   ========================================================== */
+.hero {
+  padding: 2.5rem 0 1rem;
+}
+
+.hero-inre {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.ingress {
+  font-size: 1.2rem;
+  max-width: 34rem;
+}
+
+.hero-bild {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--rundning);
+  border: 6px solid var(--beige);
+}
+
+/* ==========================================================
+   SEKTIONER
+   ========================================================== */
+.sektion {
+  padding: 3.5rem 0;
+}
+
+.sektion-vit {
+  background: var(--vit);
+}
+
+.sektion-ingress {
+  font-size: 1.15rem;
+  margin-bottom: 2rem;
+}
+
+/* Mörk sektion (kontakt) */
+.sektion-mork {
+  background: var(--gragron);
+  color: var(--kram);
+}
+
+.sektion-mork h2 {
+  color: var(--kram);
+}
+
+.sektion-mork a {
+  color: #FFFFFF;
+}
+
+.sektion-mork a:focus-visible {
+  outline-color: var(--kram);
+}
+
+/* ==========================================================
+   PRODUKTER
+   ========================================================== */
+.produkter {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.produkt {
+  display: flex;
+  flex-direction: column;
+  background: var(--kram);
+  border-radius: var(--rundning);
+  overflow: hidden;
+}
+
+/* Alla produktbilder beskärs till samma format (4:3), så att korten blir lika höga.
+   Motivet ska ligga i mitten av bilden. */
+.produkt img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.produkt-text {
+  padding: 1.25rem 1.25rem 1.5rem;
+}
+
+.pris {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--brun);
+}
+
+.pristabell {
+  border-collapse: collapse;
+  min-width: 12rem;
+}
+
+.pristabell caption {
+  text-align: left;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.pristabell th,
+.pristabell td {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--beige);
+  text-align: left;
+}
+
+.pristabell th {
+  font-weight: normal;
+  padding-right: 2rem;
+}
+
+.pristabell td {
+  font-weight: 700;
+  color: var(--brun);
+  text-align: right;
+}
+
+.bestall {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  border: 2px solid var(--beige);
+  border-radius: var(--rundning);
+  max-width: 720px;
+}
+
+/* ==========================================================
+   TEAMET
+   ========================================================== */
+.teamet-inre {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.team-lista {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team-lista li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--beige);
+}
+
+.team-lista span {
+  color: var(--brun);
+}
+
+.team-bild {
+  width: 100%;
+  max-width: 340px;
+  border-radius: var(--rundning);
+}
+
+/* ==========================================================
+   KONTAKT
+   ========================================================== */
+.kontakt-lista {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kontakt-lista li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(237, 229, 216, 0.3);
+}
+
+.kontakt-lista span {
+  min-width: 6rem;
+}
+
+.kontakt-lista a {
+  font-weight: 600;
+}
+
+/* ==========================================================
+   SIDFOT
+   ========================================================== */
+.sidfot {
+  background: var(--text);
+  color: var(--kram);
+  padding: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.sidfot p {
+  margin: 0.25rem 0;
+}
+
+/* ==========================================================
+   STÖRRE SKÄRMAR (surfplatta och dator)
+   ========================================================== */
+@media (min-width: 700px) {
+  .produkter {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .teamet-inre {
+    grid-template-columns: 1fr auto;
+    gap: 3rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .hero {
+    padding: 4rem 0 2rem;
+  }
+
+  .hero-inre {
+    grid-template-columns: 1.1fr 1fr;
+    gap: 3rem;
+  }
+}

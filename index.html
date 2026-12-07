@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SIDANS TITEL OCH BESKRIVNING (syns i Google och när länken delas) ===== -->
+  <title>Coaster UF – glasunderlägg och grytunderlägg i kork</title>
+  <meta name="description" content="Coaster UF är ett UF-företag från Lund som gör glasunderlägg och grytunderlägg i kork med motiv från Skåne.">
+
+  <!-- Open Graph: hur sidan ser ut när länken delas på t.ex. Instagram eller i chattar -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coaster UF – underlägg i kork">
+  <meta property="og:description" content="Glasunderlägg och grytunderlägg i kork med motiv från Skåne. Ett UF-företag från Lund.">
+  <meta property="og:image" content="https://stellaliedberg.github.io/coasteruf26-web/bilder/glasunderlagg-motiv.jpg">
+  <meta property="og:url" content="https://stellaliedberg.github.io/coasteruf26-web/">
+
+  <link rel="icon" href="bilder/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== SIDHUVUD OCH MENY ===== -->
+  <header class="sidhuvud">
+    <div class="behallare sidhuvud-inre">
+      <a class="logga" href="#">Coaster UF</a>
+      <nav aria-label="Meny">
+        <ul class="meny">
+          <li><a href="#om-oss">Om oss</a></li>
+          <li><a href="#produkter">Produkter</a></li>
+          <li><a href="#teamet">Teamet</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO (det första man ser) ===== -->
+    <section class="hero">
+      <div class="behallare hero-inre">
+        <div class="hero-text">
+          <h1>Underlägg i kork med motiv från Skåne</h1>
+          <!-- Ändra meningen nedan om ni vill beskriva företaget på ett annat sätt -->
+          <p class="ingress">Vi är Coaster UF, ett UF-företag från Lund. Vi gör glasunderlägg och grytunderlägg i kork och trycker motiven själva.</p>
+          <div class="knappar">
+            <a class="knapp" href="#produkter">Se produkter och priser</a>
+            <a class="knapp knapp-ljus" href="#kontakt">Beställ</a>
+          </div>
+        </div>
+        <img class="hero-bild" src="bilder/glasunderlagg-motiv.jpg" width="600" height="450"
+             alt="Runda glasunderlägg i kork med motiven Skanör, God Jul, slott, tomte, snöflinga och julgran.">
+      </div>
+    </section>
+
+    <!-- ===== OM OSS ===== -->
+    <section id="om-oss" class="sektion">
+      <div class="behallare smal">
+        <h2>Om oss</h2>
+        <!-- Ändra texten i styckena nedan -->
+        <p>Coaster UF är ett svenskt UF-företag som skapar stilrena och minimalistiska underlägg i kork. Vårt mål är att erbjuda praktiska och vackra produkter som passar in i alla hem. Vi fokuserar på skandinavisk design, enkelhet och hållbarhet.</p>
+        <p>Motiven är inspirerade av skånska platser, till exempel Lund, Malmö och Lomma. Ett underlägg skyddar bordet, men det kan också vara en present eller ett minne från en plats man tycker om.</p>
+        <p>För att inte göra fler underlägg än vi behöver köper vi in material efter hur mycket som efterfrågas. Vi väljer hellre tidlösa motiv än sådant som bara är trendigt just nu.</p>
+      </div>
+    </section>
+
+    <!-- ===== PRODUKTER ===== -->
+    <section id="produkter" class="sektion sektion-vit">
+      <div class="behallare">
+        <h2>Produkter</h2>
+        <p class="sektion-ingress">Alla underlägg är gjorda i kork, och motiven trycker vi själva.</p>
+
+        <div class="produkter">
+
+          <!-- PRODUKTKORT: kopiera från <article> till </article> för att lägga till en ny produkt -->
+          <article class="produkt">
+            <img src="bilder/glasunderlagg-motiv.jpg" width="600" height="450"
+                 alt="Glasunderlägg i kork med olika motiv, bland annat Skanör, God Jul och en julgran.">
+            <div class="produkt-text">
+              <h3>Glasunderlägg</h3>
+              <p>Runda underlägg i kork med olika motiv. Just nu finns bland annat Skanör, God Jul, slott, tomte, snöflinga och julgran.</p>
+              <!-- Priser: ändra siffrorna här -->
+              <table class="pristabell">
+                <caption>Pris</caption>
+                <tbody>
+                  <tr><th scope="row">1 st</th><td>39 kr</td></tr>
+                  <tr><th scope="row">2 st</th><td>69 kr</td></tr>
+                  <tr><th scope="row">3 st</th><td>100 kr</td></tr>
+                  <tr><th scope="row">4 st</th><td>120 kr</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- PRODUKTKORT -->
+          <article class="produkt">
+            <img src="bilder/grytunderlagg-malmo.jpg" width="450" height="600"
+                 alt="Runda grytunderlägg i kork med Malmös silhuett och texten MALMÖ.">
+            <div class="produkt-text">
+              <h3>Grytunderlägg</h3>
+              <p>Runda grytunderlägg i kork med Malmös silhuett och texten "MALMÖ".</p>
+              <p class="pris">55 kr</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Så beställer man -->
+        <div class="bestall">
+          <h3>Så beställer du</h3>
+          <p>Skicka ett meddelande till oss på Instagram eller mejla oss. Skriv vilka motiv du vill ha och hur många.</p>
+          <p>[Skriv hur kunden får sin beställning, till exempel hämtning i Lund, och hur man betalar]</p>
+          <a class="knapp" href="#kontakt">Till kontaktuppgifterna</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TEAMET ===== -->
+    <section id="teamet" class="sektion">
+      <div class="behallare teamet-inre">
+        <div>
+          <h2>Teamet</h2>
+          <p>Coaster UF drivs av tre elever på Hedda Anderssongymnasiet i Lund.</p>
+          <!-- Ändra namn och roller här -->
+          <ul class="team-lista">
+            <li><strong>Stella Liedberg</strong> <span>VD</span></li>
+            <li><strong>Theo Strandberg</strong> <span>Ekonomiansvarig</span></li>
+            <li><strong>Alexander Nilsson</strong> <span>Produktansvarig</span></li>
+          </ul>
+        </div>
+        <img class="team-bild" src="bilder/teamet-vid-bordet.jpg" width="338" height="600"
+             alt="Teamet bakom Coaster UF vid sitt säljbord med underlägg och prislista.">
+      </div>
+    </section>
+
+    <!-- ===== KONTAKT ===== -->
+    <section id="kontakt" class="sektion sektion-mork">
+      <div class="behallare smal">
+        <h2>Kontakt</h2>
+        <p>Vill du beställa eller har du en fråga? Hör av dig!</p>
+        <!-- Ändra e-post och användarnamn här. Ändra både länken (href) och texten. -->
+        <ul class="kontakt-lista">
+          <li><span>E-post</span> <a href="mailto:coasteruf55@gmail.com">coasteruf55@gmail.com</a></li>
+          <li><span>Instagram</span> <a href="https://www.instagram.com/uf_coaster26/">@uf_coaster26</a></li>
+          <li><span>TikTok</span> <a href="https://www.tiktok.com/@coaster_uf">@coaster_uf</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== SIDFOT ===== -->
+  <footer class="sidfot">
+    <div class="behallare">
+      <p>Coaster UF – ett UF-företag inom Ung Företagsamhet</p>
+      <p>Hedda Anderssongymnasiet, Lund · 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
