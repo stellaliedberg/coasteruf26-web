@@ -19,7 +19,7 @@ Ditt jobb är att sätta upp repot och en färdig första version av sidan, så 
 - Teammedlemmar och roller: Stella Liedberg, VD; Theo Strandberg, Ekonomiansvarig; Alexander Nilsson, Produktansvarig (bekräftat, inte "Produktutvecklare" som i affärsplanen)
 - Kontakt: coasteruf55@gmail.com, Instagram: uf_coaster26 (bekräftat, affärsplanens uf_coasters är fel), TikTok: coaster_uf
 - Skola och ort: Hedda Anderssongymnasiet, Lund
-- Bilder (i `bilder/`):
+- Bilder (i `bilder/`): tillfälliga och med låg upplösning (cirka 600×450 px). Stella tar närbilder på produkterna, och de ska ersätta produktbilderna senare. Bygg så att det räcker att byta fil med samma namn, och beskriv i README hur man gör.
   - `grytunderlagg-malmo.jpg` – runda grytunderlägg i kork med Malmö-silhuett och texten "MALMÖ" (produktbild)
   - `glasunderlagg-motiv.jpg` – glasunderlägg i kork med olika motiv: Skanör, God Jul, slott, tomte, snöflinga, julgran (produktbild)
   - `forsaljningsbord.jpg` – företagets säljbord med produkter, skylt och prislista
